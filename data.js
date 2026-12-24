@@ -1,5 +1,5 @@
 const hosted=typeof google!=='undefined'&&!!google.script?.run
-const endpoint=''
+const endpoint='https://script.google.com/macros/s/AKfycbzZgzuB9_FUK2_nRfptSYRhOF3Hijst9x_ngLMunO-FVfRUcPhoEldUJufkdqKFQmBD/exec'
 const key='terra08-v1'
 async function request(auth,q){
  if(hosted||auth.url){
@@ -18,3 +18,4 @@ async function request(auth,q){
  }
  return navigator.locks?navigator.locks.request(key,execute):execute()
 }
+
